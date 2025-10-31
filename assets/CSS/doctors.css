@@ -1,0 +1,287 @@
+/* :root {
+    --main_color: #9B0014;
+    --back_up: #7B1212;
+} */
+
+#Events {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50px;
+    margin-top: 4rem;
+}
+
+#Events .Top {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 30%;
+    height: auto;
+}
+
+#Events .Top .welcome h1 {
+    color: #00BD7A;
+    font-size: x-large;
+}
+
+#Events .Top .welcome span {
+    display: inline-block;
+    border-bottom: 4px solid #00BD7A;
+    padding-bottom: 4px;
+    width: 100%;
+}
+
+#Events .Top .welcome p {
+    margin-top: 20px;
+}
+
+#Events .Bottom {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    padding: 49px;
+
+}
+
+#Events .Bottom .headline h1 {
+    font-size: 20px;
+    height: 64px;
+}
+
+#Events .Bottom .cards {
+    padding: 30px;
+    margin-top: 60px;
+    background: #ffffff;
+    width: 100%;
+    height: auto;
+    gap: 75px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+}
+
+#Events .Bottom .card {
+    width: 250px;
+    height: auto;
+    background-color: rgb(255, 255, 255);
+    height: auto;
+    box-shadow: 0px 0px 4px 0px black;
+    transition: all 0.5s ease;
+    border-radius: 20px;
+}
+
+.Top {
+    border-radius: 20px 20px 0px 0px;
+}
+
+#Events .Bottom .card:nth-child(1) .Top {
+    width: 100%;
+    height: 245px;
+    background-image: url("../../images/drsaid.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+#Events .Bottom .card:nth-child(2) .Top {
+    width: 100%;
+    height: 245px;
+
+    background-image: url("../../images/dramal.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+#Events .Bottom .card:nth-child(3) .Top {
+    width: 100%;
+    height: 245px;
+    background-image: url("../../images/drcherihane.webp");
+    background-size: cover;
+    background-position: center;
+}
+
+#Events .Bottom .card:nth-child(4) .Top {
+    width: 100%;
+    height: 245px;
+
+    background-image: url("../../images/dromar.webp");
+    background-size: cover;
+    background-position: center;
+}
+
+#Events .Bottom .card .Bottom {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+}
+
+#Events .Bottom .card .Bottom span {
+    display: inline-block;
+    border-bottom: 4px solid #9B0014;
+    padding-bottom: 4px;
+    width: 50%;
+}
+
+#Events .info {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+#Events .info .time_location {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#Events .info .time_location p {
+    text-decoration: solid;
+    font-size: 20px;
+    color: #7B1212;
+}
+
+#Events .Bottom .card:hover {
+    transform: translateY(-7px);
+    box-shadow: 2px 2px 4px 2px #00BD7A;
+}
+
+#Events .Bottom-2 {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    padding: 49px;
+
+}
+
+#Events .Bottom-2 .headline h1 {
+    font-size: 20px;
+    height: 64px;
+}
+
+#Events .Bottom-2 .cards {
+    padding: 30px;
+    margin-top: 60px;
+    background: #ffffff;
+    width: 100%;
+    height: auto;
+    gap: 75px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+}
+
+#Events .Bottom-2 .card {
+    width: 250px;
+    height: auto;
+    background-color: rgb(255, 255, 255);
+    height: auto;
+    box-shadow: 0px 0px 4px 0px black;
+    transition: all 0.5s ease;
+    border-radius: 20px;
+}
+
+#Events .Bottom-2 .card:nth-child(1) .Top {
+    width: 100%;
+    height: 245px;
+
+    background-image: url("../../images/drraissoni.webp");
+    background-size: cover;
+    background-position: center;
+}
+
+#Events .Bottom-2 .card:nth-child(2) .Top {
+    width: 100%;
+    height: 245px;
+
+    background-image: url("../../images/drkawtar.webp");
+    background-size: cover;
+    background-position: center;
+}
+
+#Events .Bottom-2 .card:nth-child(3) .Top {
+    width: 100%;
+    height: 245px;
+
+    background-image: url("../../images/drwafae.webp");
+    background-size: cover;
+    background-position: center;
+}
+
+#Events .Bottom-2 .card:nth-child(4) .Top {
+    width: 100%;
+    height: 245px;
+
+    background-image: url("../../images/drhiba.webp");
+    background-size: cover;
+    background-position: center;
+}
+
+#Events .Bottom-2 .card .Bottom {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+}
+
+#Events .Bottom-2 .card .Bottom span {
+    display: inline-block;
+    border-bottom: 4px solid #9B0014;
+    padding-bottom: 4px;
+    width: 50%;
+}
+
+
+
+#Events .info .time_location {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#Events .info .time_location p {
+    text-decoration: solid;
+    font-size: 20px;
+    color: #00cc03;
+}
+
+#Events .Bottom-2 .card:hover {
+    transform: translateY(-7px);
+    box-shadow: 2px 2px 4px 2px #00BD7A;
+}
+
+#Events .info .des p {
+    color: rgba(0, 0, 0, 0.5);
+    height: 45px;
+}
+
+#Events .info .time_location {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#Events .info .time_location p {
+    text-decoration: solid;
+    font-size: 20px;
+    color: #00ce03;
+}
+

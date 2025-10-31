@@ -1,0 +1,260 @@
+@import "tailwindcss";
+
+   #accueil {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #00BD7A 0%, #ffffff 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        #accueil::before {
+            content: '';
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(0, 102, 255, 0.15) 0%, transparent 70%);
+            top: -200px;
+            right: -200px;
+            border-radius: 50%;
+        }
+
+        #accueil::after {
+            content: '';
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(0, 217, 255, 0.1) 0%, transparent 70%);
+            bottom: -100px;
+            left: -100px;
+            border-radius: 50%;
+        }
+        .slide{
+            display: none;
+        }
+        .slide.active {
+            display: block;
+        }
+
+        .hero-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 3rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+            margin-top: 5%;
+            margin-bottom: 5%;
+        }
+
+        .hero-text h1 {
+            font-size: 4.5rem;
+            font-weight: 800;
+            color: white;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.02em;
+        }
+
+        /* .hero-text h1 .highlight {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        } */
+
+        .hero-text p {
+            font-size: 1.25rem;
+            color:black;
+            margin-bottom: 2.5rem;
+            line-height: 1.8;
+        }
+        
+        .hero-image {
+            position: relative;
+            /* border: 1px solid rgba(255, 255, 255, 0.6);
+            border-radius: 24px; */
+            margin-bottom: -10px;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 24px;
+            box-shadow: 0 30px 60px white;
+        }
+
+
+
+
+
+
+         /* ==================== FORMATIONS MODERNE ==================== */
+   
+        #formations {
+            padding: 8rem 3rem;
+            background: linear-gradient(135deg, #ffffff 0%, #00BD7A 100%);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 5rem;
+        }
+
+        .section-header .tag {
+            display: inline-block;
+            padding: 0.5rem 1.5rem;
+            background: rgba(0, 102, 255, 0.1);
+            color: white;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .section-header h2 {
+            font-size: 3rem;
+            font-weight: 800;
+            color: #00BD7A;
+            margin-bottom: 1rem;
+            letter-spacing: -0.02em;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+        }
+
+        .formations-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .formation-card {
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            transition: all 0.4s;
+            border: 2px solid #00BD7A;
+        }
+
+        .formation-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+        }
+
+        .formation-card .image {
+            width: 100%;
+            height: 240px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .formation-card .image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s;
+        }
+
+        .formation-card:hover .image img {
+            transform: scale(1.1);
+        }
+
+        .formation-card .content {
+            padding: 2rem;
+        }
+
+        /* .formation-card .badge {
+            display: inline-block;
+            padding: 0.4rem 1rem;
+            background: rgba(0, 102, 255, 0.1);
+            color: var(--primary);
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        } */
+
+        .formation-card h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            /* color: var(--dark); */
+            margin-bottom: 1rem;
+        }
+
+        .formation-card p {
+            /* color: var(--gray); */
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        .formation-card .learn-more {
+            color: rgba(104, 104, 230, 0.944);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: gap 0.3s;
+        }
+
+        .formation-card .learn-more:hover {
+            gap: 1rem;
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+         /* ==================== RESPONSIVE ==================== */
+        @media (max-width: 1024px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-text h1 {
+                font-size: 3rem;
+            }
+            .slide{
+                margin-top: 5%;
+            }
+            .formations-grid {
+                grid-template-columns: 1fr;
+            }
+            
+        }
+
+        @media (max-width: 768px) {
+
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+            #formations {
+                padding: 4rem 1.5rem;
+            }
+        }

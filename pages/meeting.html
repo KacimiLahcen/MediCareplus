@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../assets/CSS/meeting.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medi-Care+</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    
+
+<nav class="bg-white dark:bg-gray-900 fixed w-full z-20 top-0 start-0 border-b border-gray-200 dark:border-gray-600">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+  <a href="../index.html" class="flex items-center space-x-3 rtl:space-x-reverse">
+      <img src="../images/logo-removebg-preview.png" class="h-8" alt="Flowbite Logo">
+  </a>
+  <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+      <button src="meeting.html" type="button" class="text-white bg-[#00BD7A] hover:bg-[#047a51] focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-4 py-2 text-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800"> <a href="meeting.html">Rendez-vous</a></button>
+      <button data-collapse-toggle="navbar-sticky" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600" aria-controls="navbar-sticky" aria-expanded="false">
+        <span class="sr-only">Open main menu</span>
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+        </svg>
+    </button>
+  </div>
+  <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-sticky">
+    <ul class="flex flex-col p-4 md:p-0 mt-4 font-medium md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0  dark:bg-gray-800 md:dark:bg-gray-900 dark:border-gray-700">
+      <li>
+        <a href="../index.html" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-[#00BD7A] md:p-0 md:dark:hover:text-[#00BD7A] dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Accueil</a>
+      </li>
+      <li>
+        <a href="doctors.html" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-[#00BD7A] md:p-0 md:dark:hover:text-[#00BD7A] dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Médecins</a>
+      </li>
+    </ul>
+  </div>
+  </div>
+</nav>
+
+
+  <section id="registeter">
+    <div class="main_section">
+      <div class="headline">
+        <h1 style="font-size: x-large;">Rendez-vous</h1>
+        <p>Remplissez les champs ci-dessous pour prendre rendez-vous:</p>
+      </div>
+      <div class="registeter_section">
+         <!-- <form onsubmit="event.preventDefault(); alert('Merci pour votre message! Nous vous répondrons très bientôt!');"> -->
+          <form>
+          <div class="writing_sec">
+          <div>
+            <label for="nom">Nom complet :</label>
+            <input type="text" id="nom" name="nom" placeholder="Entrez votre nom" >
+          </div>
+
+          <div>
+            <label for="email">Adresse e-mail :</label>
+            <input type="email" id="email" name="email" placeholder="exemple@mail.com" >
+          </div>
+
+          <div>
+            <label for="telephone">Date :</label>
+            <input type="date" id="telephone" name="telephone" placeholder="Ex : 0612345678" pattern="^0[5-7][0-9]{8}$" >
+          </div>
+
+          <div>
+            <label for="genre">Choisir un médecin:</label>
+            <select id="genre" name="genre" >
+              <option value="">-- Sélectionnez --</option>
+              <option value="said">Dr Said BENYAKHLEF</option>
+              <option value="amal">Dr Amal RIAH</option>
+              <option value="dassouli">Dr Cherihane DASSOULI</option>
+              <option value="omar">Dr Omar MAQBOUB</option>
+              <option value="raissouni">Dr Raissouni RAISSOUN</option>
+              <option value="kawtar">Dr Kawtar AYYAD</option>
+              <option value="alami">Dr Ouafae ALAMI</option>
+              <option value="hiba">Dr Hiba ISMAIL</option>
+            </select>
+          </div>
+
+          </div>
+          <button type="submit" class="btn-inscrire">S'inscrire</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+
+<footer class="bg-[#00BD7A] shadow-sm dark:bg-gray-900 ">
+    <div class="w-full max-w-screen-xl mx-auto p-4 md:py-8">
+        <span class="block text-sm text-dark-500 sm:text-center dark:text-dark-400">© 2025 <a href="index.html" class="hover:underline">MediCare+</a>. All Rights Reserved.</span>
+    </div>
+</footer>
+
+
+<script src="../assets/JS/script.js"></script>
+</body>
+</html>
